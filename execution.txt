@@ -1,0 +1,18 @@
+# Execution Instructions for Mystery Adventure Puzzle Game using Generative AI
+
+# Step 1: Run the game
+python main.py
+
+# Step 2: The program will automatically start the interactive text-based puzzle game.
+#          Enter your answers or type "hint" if you need help.
+
+# Step 3: Once you finish all puzzles, the game will display your score and credits.
+
+# Step 4: The results will be saved automatically in:
+#          - sample_output.txt (text transcript)
+#          - sample_log.json (structured log of gameplay)
+
+# Requirements:
+# - Python 3.10+
+# - Install dependencies before running:
+pip install torch transformers langchain

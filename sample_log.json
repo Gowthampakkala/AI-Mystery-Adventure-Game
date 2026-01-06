@@ -1,0 +1,27 @@
+{
+  "player_name": "Gowtham",
+  "session_id": "2025-10-13-01",
+  "total_puzzles": 3,
+  "score": 3,
+  "puzzles": [
+    {
+      "question": "I speak without a mouth and hear without ears. What am I?",
+      "answer": "echo",
+      "correct": true,
+      "model_used": "Flan-T5-small, GPT-Neo"
+    },
+    {
+      "question": "What has keys but can’t open locks?",
+      "answer": "piano",
+      "correct": true,
+      "model_used": "Flan-T5-small, GPT-Neo"
+    },
+    {
+      "question": "What can travel around the world while staying in one corner?",
+      "answer": "stamp",
+      "correct": true,
+      "model_used": "Flan-T5-small, GPT-Neo"
+    }
+  ],
+  "timestamp": "2025-10-13T22:00:00"
+}

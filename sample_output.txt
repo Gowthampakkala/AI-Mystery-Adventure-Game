@@ -1,0 +1,25 @@
+Mystery Adventure Puzzle Game using Generative AI
+-------------------------------------------------
+Welcome, explorer! You wake up in a mysterious lab filled with glowing terminals.
+
+Puzzle 1: I speak without a mouth and hear without ears. What am I?
+> Your Answer: echo
+✅ Correct! You solved the first riddle.
+
+Puzzle 2: What has keys but can’t open locks?
+> Your Answer: piano
+✅ Correct again! You’re doing great.
+
+Puzzle 3: What can travel around the world while staying in one corner?
+> Your Answer: stamp
+✅ Perfect! You’ve completed the final challenge.
+
+Congratulations! 🎉
+You’ve escaped the AI simulation.
+
+Your final score: 3 / 3
+Game log saved to sample_log.json
+
+--- END OF GAME ---
+Developed by Gowtham (HPPCS02)
+Powered by Flan-T5 and GPT-Neo
